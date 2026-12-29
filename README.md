@@ -12,9 +12,6 @@
 
 ---
 
-### 🎮 Games
-* **Minecraft**
-
 ---
 
 ### 📬 How to reach me
