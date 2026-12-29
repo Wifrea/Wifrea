@@ -1,10 +1,7 @@
 # Hi, I'm Wifrea 👋
 
  Currently learning **Python**, **HTML**, **css**, **Java** and, **JS**.
-
- Enthusiast of the **Linux** ecosystem.
-
- In my free time, I play **Minecraft**.
+ Experienced with AI coding
 
 ---
 
